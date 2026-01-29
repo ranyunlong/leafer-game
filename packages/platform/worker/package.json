@@ -1,6 +1,6 @@
 {
   "name": "@leafer-game/worker",
-  "version": "2.0.0",
+  "version": "2.0.1-beta.3",
   "description": "@leafer-game/worker",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
@@ -14,7 +14,11 @@
   "types": "types/index.d.ts",
   "unpkg": "dist/worker.min.js",
   "jsdelivr": "dist/worker.min.js",
-  "files": ["src","types","dist"],
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/leaferjs/leafer-game.git"
@@ -29,16 +33,16 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer-ui/worker": "2.0.0",
-    "@leafer-ui/draw": "2.0.0",
-    "@leafer-ui/core": "2.0.0",
-    "@leafer-game/partner": "2.0.0",
-    "@leafer-in/robot": "2.0.0",
-    "@leafer-in/state": "2.0.0",
-    "@leafer-in/animate": "2.0.0",
-    "@leafer-in/motion-path": "2.0.0",
-    "@leafer-in/find": "2.0.0",
-    "@leafer-in/color": "2.0.0",
-    "@leafer-in/interface": "2.0.0"
+    "@leafer-ui/worker": "workspace:*",
+    "@leafer-ui/draw": "workspace:*",
+    "@leafer-ui/core": "workspace:*",
+    "@leafer-game/partner": "workspace:*",
+    "@leafer-in/robot": "workspace:*",
+    "@leafer-in/state": "workspace:*",
+    "@leafer-in/animate": "workspace:*",
+    "@leafer-in/motion-path": "workspace:*",
+    "@leafer-in/find": "workspace:*",
+    "@leafer-in/color": "workspace:*",
+    "@leafer-in/interface": "workspace:*"
   }
 }
